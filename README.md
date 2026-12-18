@@ -19,3 +19,7 @@ Reinicie o Copilot. Atualizar: `git pull && ./install.sh`.
 - `skills/` Android: android-clean-architecture, kotlin-patterns, kotlin-coroutines-flows, kotlin-testing
 
 Instala em `~/.copilot/agents` e `~/.copilot/skills`.
+
+## Créditos
+
+Skills originadas de everything-claude-code (ECC), licença MIT. Ver `skills/LICENSE-ECC`.
