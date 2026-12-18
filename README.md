@@ -5,8 +5,8 @@ Agente Copilot para features iOS/Android. Detecta a plataforma do repo e usa as 
 ## Instalação
 
 ```bash
-git clone <URL_DO_REPO> mobile-feature
-cd mobile-feature
+git clone https://github.com/Crewlan/agent-mobile.git
+cd agent-mobile
 ./install.sh
 ```
 
