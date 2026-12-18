@@ -54,6 +54,7 @@ install.bat
 - `agents/mobile-feature.agent.md`
 - `skills/` iOS: swiftui-patterns, swift-concurrency-6-2, swift-protocol-di-testing, swift-actor-persistence
 - `skills/` Android: android-clean-architecture, kotlin-patterns, kotlin-coroutines-flows, kotlin-testing
+- `skills/` memória do projeto (ambas): context-and-decisions, architecture-decision-records
 
 ## Créditos
 

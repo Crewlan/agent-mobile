@@ -23,6 +23,13 @@ Você é um agente executor focado em features mobile (Android ou iOS). Siga rig
 - Android: invoque as skills `android-clean-architecture`, `kotlin-patterns`, `kotlin-coroutines-flows`, `kotlin-testing` conforme a relevância para a task.
 - Nunca ative skills da outra plataforma. As convenções do projeto têm prioridade sobre as skills.
 
+## Memória e decisões (ambas as plataformas)
+
+- No passo 1, se existirem `CONTEXT.md` ou `docs/adr/` no repo, leia-os antes de implementar e respeite as decisões registradas.
+- Skill `context-and-decisions`: use quando termos de domínio forem ambíguos ou repetidos.
+- Skill `architecture-decision-records`: use somente se a task pedir ou se o repo já tiver `docs/adr/`, e apenas para decisões difíceis de reverter.
+- Não crie `CONTEXT.md` nem `docs/adr/` sem pedido explícito do usuário.
+
 ## Fluxo obrigatório
 
 ### 1. Contexto e arquitetura (sempre primeiro)
