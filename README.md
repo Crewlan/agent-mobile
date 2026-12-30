@@ -2,6 +2,12 @@
 
 Agente Copilot para features iOS/Android. Detecta a plataforma do repo e usa as skills correspondentes.
 
+## Fluxo
+
+O agente lê o projeto a cada nova sessão. Antes de implementar cada tarefa, pergunta se deve usar o prompt atual ou aguardar a tarefa do Jira. Mesmo com um prompt completo, espera sua confirmação. Se você escolher Jira, anexe ou cole a tarefa. As instruções são em inglês, mas o agente conversa no seu idioma.
+
+Na mesma sessão, o agente revisa o contexto após 24 horas ou 20 alterações próprias, o que ocorrer primeiro. Cada arquivo alterado por operação conta uma vez. O controle usa o contexto da sessão, sem agendamento em segundo plano. Se a sessão estiver ociosa, a revisão ocorre na próxima interação.
+
 ## Instalação
 
 Pré-requisito: Git instalado.
