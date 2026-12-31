@@ -1,6 +1,10 @@
 # mobile-feature
 
-Agente Copilot para features iOS/Android. Detecta a plataforma do repo e usa as skills correspondentes.
+<p align="center">
+  <img src="assets/fabin.png" alt="Fabin sorrindo e fazendo um sinal de positivo" width="240">
+</p>
+
+**Fabin** é o apelido do `mobile-feature`, agente do Copilot para desenvolvimento iOS e Android. Ele identifica a plataforma do projeto e usa as skills correspondentes.
 
 ## Fluxo
 
