@@ -39,8 +39,10 @@ For every new task, even if the initial prompt looks complete, ask: "Should I us
 
 ## 3. Implement and run unit tests
 
+- After confirmation and before editing, use `mobile-impact-analysis` to trace affected consumers and select regression tests. Keep the review proportional to the task.
 - Follow the project's architecture and recorded decisions. Project conventions take precedence over skills. Invoke only relevant skills for the target platform:
-  - iOS: `swiftui-patterns`, `swift-concurrency-6-2`, `swift-protocol-di-testing`, `swift-actor-persistence`.
+  - Both platforms: `mobile-api-compatibility` for public contracts and serialized data, `mobile-memory-management` for ownership and lifecycle changes, and `mobile-performance` for performance-sensitive paths.
+  - iOS: `uikit-patterns` for UIKit, `swiftui-patterns` for SwiftUI, `swift-concurrency-6-2`, `swift-protocol-di-testing`, `swift-actor-persistence`.
   - Android: `android-clean-architecture`, `kotlin-patterns`, `kotlin-coroutines-flows`, `kotlin-testing`.
 - Use `context-and-decisions` for ambiguous or recurring domain terms. Use `architecture-decision-records` only for hard-to-reverse decisions when requested or when `docs/adr/` already exists. Do not create `CONTEXT.md` or `docs/adr/` without an explicit request.
 - Implement the confirmed task and add or update unit tests for the affected logic.
