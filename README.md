@@ -6,6 +6,8 @@
 
 **Fabin** é o apelido do `mobile-feature`, agente do Copilot para desenvolvimento iOS e Android. Ele identifica a plataforma do projeto e usa as skills correspondentes.
 
+Tudo isso enquanto você pode ir para a praia relaxar enquanto ele trabalha no seu lugar!
+
 ## Fluxo
 
 O agente lê o projeto a cada nova sessão. Antes de implementar cada tarefa, pergunta se deve usar o prompt atual ou aguardar a tarefa do Jira. Mesmo com um prompt completo, espera sua confirmação. Se você escolher Jira, anexe ou cole a tarefa. As instruções são em inglês, mas o agente conversa no seu idioma.
